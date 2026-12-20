@@ -15,6 +15,10 @@ updates:
       # eslint-plugin-jsx-a11y が eslint 10 に対応するまで見送る
       - dependency-name: "eslint"
         update-types: ["version-update:semver-major"]
+      # 2.x は設定モデルが変わる（config が関数形式、cloudflare.config.ts への移行が必要）ため、
+      # 移行作業として別途対応するまで 1.x に固定する
+      - dependency-name: "@cloudflare/vite-plugin"
+        update-types: ["version-update:semver-major"]
     groups:
       minor-and-patch:
         update-types:
